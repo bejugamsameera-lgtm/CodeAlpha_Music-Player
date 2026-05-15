@@ -1,10 +1,10 @@
-🎵  Music Player
+## 🎵  Music Player
 
-📖 Project Overview
+## 📖 Project Overview
 
 The Music Player is an interactive web application developed as part of the Frontend Development Internship at CodeAlpha. This project allows users to play and manage audio tracks through a simple and attractive interface. It includes essential audio controls such as play, pause, next, and previous, along with a progress bar, volume control, and song information display. The application is fully responsive and works smoothly across desktop, tablet, and mobile devices.
 
-✨ Key Features
+## ✨ Key Features
 
 🎧 Play and pause functionality
 
@@ -23,7 +23,7 @@ The Music Player is an interactive web application developed as part of the Fron
 📱 Responsive and user-friendly design
 
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 🌐 HTML
 
